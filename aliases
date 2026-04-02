@@ -1,0 +1,9 @@
+# python (system safe)
+python() { /usr/bin/python3 "$@"; }
+pip()    { /usr/bin/python3 -m pip "$@"; }
+
+# git
+alias gs='git status'
+alias gc='git commit'
+alias gp='git push'
+alias gl='git pull'
